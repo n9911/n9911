@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "login": "n9911",
-  "observedAt": "2026-12-08T02:12:09.860Z",
+  "observedAt": "2026-12-09T11:35:43.682Z",
   "refreshHours": 6,
   "window": {
-    "since": "2026-11-09T00:00:00.000Z",
-    "until": "2026-12-08T02:12:09.860Z",
+    "since": "2026-11-10T00:00:00.000Z",
+    "until": "2026-12-09T11:35:43.682Z",
     "timezone": "UTC"
   },
   "scope": "Owned public repositories including forks; unique default-branch commits by all authors. Language bytes describe repositories, not skill or authorship. Public events are a limited activity feed, not visitor analytics.",
@@ -14,7 +14,7 @@
     "forks": 0,
     "stars": 0,
     "openIssuesAndPullRequests": 0,
-    "uniqueCommits30d": 32
+    "uniqueCommits30d": 30
   },
   "repositories": [
     {
@@ -38,10 +38,6 @@
     "Makefile": 60
   },
   "daily": [
-    {
-      "day": "2026-11-09",
-      "commits": 3
-    },
     {
       "day": "2026-11-10",
       "commits": 1
@@ -156,14 +152,16 @@
     },
     {
       "day": "2026-12-08",
+      "commits": 1
+    },
+    {
+      "day": "2026-12-09",
       "commits": 0
     }
   ],
   "publicEvents": {
-    "counts": {
-      "PushEvent": 2
-    },
-    "observed": 2,
+    "counts": {},
+    "observed": 0,
     "feedLimit": 300,
     "feedLimitReached": false,
     "maxApiLatencyHours": 6
@@ -171,9 +169,9 @@
   "sources": [
     "https://api.github.com/users/n9911/repos?type=owner&sort=full_name&per_page=100&page=1",
     "https://api.github.com/repos/n9911/locale-check/languages",
-    "https://api.github.com/repos/n9911/locale-check/commits?sha=main&since=2026-11-09T00:00:00.000Z&until=2026-12-08T02:12:09.860Z&per_page=100&page=1",
+    "https://api.github.com/repos/n9911/locale-check/commits?sha=main&since=2026-11-10T00:00:00.000Z&until=2026-12-09T11:35:43.682Z&per_page=100&page=1",
     "https://api.github.com/repos/n9911/n9911/languages",
-    "https://api.github.com/repos/n9911/n9911/commits?sha=main&since=2026-11-09T00:00:00.000Z&until=2026-12-08T02:12:09.860Z&per_page=100&page=1",
+    "https://api.github.com/repos/n9911/n9911/commits?sha=main&since=2026-11-10T00:00:00.000Z&until=2026-12-09T11:35:43.682Z&per_page=100&page=1",
     "https://api.github.com/users/n9911/events/public?per_page=100&page=1"
   ],
   "automation": {
