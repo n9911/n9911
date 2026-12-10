@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "login": "n9911",
-  "observedAt": "2026-12-09T11:35:43.682Z",
+  "observedAt": "2026-12-10T03:14:17.379Z",
   "refreshHours": 6,
   "window": {
-    "since": "2026-11-10T00:00:00.000Z",
-    "until": "2026-12-09T11:35:43.682Z",
+    "since": "2026-11-11T00:00:00.000Z",
+    "until": "2026-12-10T03:14:17.379Z",
     "timezone": "UTC"
   },
   "scope": "Owned public repositories including forks; unique default-branch commits by all authors. Language bytes describe repositories, not skill or authorship. Public events are a limited activity feed, not visitor analytics.",
@@ -38,10 +38,6 @@
     "Makefile": 60
   },
   "daily": [
-    {
-      "day": "2026-11-10",
-      "commits": 1
-    },
     {
       "day": "2026-11-11",
       "commits": 1
@@ -156,6 +152,10 @@
     },
     {
       "day": "2026-12-09",
+      "commits": 1
+    },
+    {
+      "day": "2026-12-10",
       "commits": 0
     }
   ],
@@ -169,9 +169,9 @@
   "sources": [
     "https://api.github.com/users/n9911/repos?type=owner&sort=full_name&per_page=100&page=1",
     "https://api.github.com/repos/n9911/locale-check/languages",
-    "https://api.github.com/repos/n9911/locale-check/commits?sha=main&since=2026-11-10T00:00:00.000Z&until=2026-12-09T11:35:43.682Z&per_page=100&page=1",
+    "https://api.github.com/repos/n9911/locale-check/commits?sha=main&since=2026-11-11T00:00:00.000Z&until=2026-12-10T03:14:17.379Z&per_page=100&page=1",
     "https://api.github.com/repos/n9911/n9911/languages",
-    "https://api.github.com/repos/n9911/n9911/commits?sha=main&since=2026-11-10T00:00:00.000Z&until=2026-12-09T11:35:43.682Z&per_page=100&page=1",
+    "https://api.github.com/repos/n9911/n9911/commits?sha=main&since=2026-11-11T00:00:00.000Z&until=2026-12-10T03:14:17.379Z&per_page=100&page=1",
     "https://api.github.com/users/n9911/events/public?per_page=100&page=1"
   ],
   "automation": {
